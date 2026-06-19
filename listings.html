@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Browse houses, apartments, villas, and commercial spaces across Chandigarh Tricity.">
+    <title>Explore Properties | Lakshays Estate</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="listings">
+    <header class="site-header" id="site-header"></header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">Explore the market</p>
+          <h1>A better shortlist starts here.</h1>
+          <p>Search verified homes for sale and rent across Chandigarh, Mohali, Kharar, Zirakpur, Panchkula, and New Chandigarh.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container listing-layout">
+          <aside class="filters-panel">
+            <h3>Refine your search</h3>
+            <form class="form-stack" id="listing-filters">
+              <div class="field">
+                <label for="location">Location</label>
+                <input id="location" name="location" placeholder="City or neighbourhood">
+              </div>
+              <div class="field">
+                <label for="offer">I want to</label>
+                <select id="offer" name="offer">
+                  <option value="">Buy or rent</option>
+                  <option value="sale">Buy</option>
+                  <option value="rent">Rent</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="type">Property type</label>
+                <select id="type" name="type">
+                  <option value="">All types</option>
+                  <option value="apartment">Apartment</option>
+                  <option value="villa">Villa</option>
+                  <option value="commercial">Commercial</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="bhk">Minimum bedrooms</label>
+                <select id="bhk" name="bhk">
+                  <option value="">Any</option>
+                  <option value="1">1+</option>
+                  <option value="2">2+</option>
+                  <option value="3">3+</option>
+                  <option value="4">4+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="max-price">Maximum price</label>
+                <select id="max-price" name="maxPrice">
+                  <option value="">Any budget</option>
+                  <option value="50000">₹50K / month</option>
+                  <option value="7500000">₹75 lakh</option>
+                  <option value="10000000">₹1 crore</option>
+                  <option value="15000000">₹1.5 crore</option>
+                  <option value="25000000">₹2.5 crore</option>
+                </select>
+              </div>
+              <div class="button-row">
+                <button class="btn btn-block" type="submit">Show properties</button>
+                <button class="btn btn-light btn-block" id="reset-filters" type="button">Clear filters</button>
+              </div>
+            </form>
+          </aside>
+
+          <div class="listing-results">
+            <div class="results-toolbar">
+              <p id="result-count">Finding properties…</p>
+              <select id="sort" aria-label="Sort properties">
+                <option value="newest">Newest first</option>
+                <option value="price-asc">Price: low to high</option>
+                <option value="price-desc">Price: high to low</option>
+              </select>
+            </div>
+            <div class="property-grid" id="listing-results">
+              <div class="skeleton"></div><div class="skeleton"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="site-footer"></footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

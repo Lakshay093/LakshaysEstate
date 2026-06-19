@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>List a Property | Lakshays Estate</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body data-page="post">
+    <header class="site-header" id="site-header"></header>
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <p class="eyebrow">List with confidence</p>
+          <h1>Put your property in front of the right people.</h1>
+          <p>Share the essential details now. Our team can help refine the presentation and verify your listing afterward.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container post-grid">
+          <aside class="post-note">
+            <h3>A stronger listing gets stronger interest.</h3>
+            <p>Specific, honest details help people understand whether your property is right for them.</p>
+            <ul>
+              <li>Use the complete neighbourhood name</li>
+              <li>Enter the realistic asking price</li>
+              <li>Mention the current furnishing state</li>
+              <li>Choose only amenities that are available</li>
+            </ul>
+          </aside>
+
+          <form class="form-card" id="post-property-form">
+            <div class="form-grid">
+              <div class="field field-full">
+                <label for="title">Property title</label>
+                <input id="title" name="title" placeholder="e.g. Sunlit three-bedroom home" required>
+              </div>
+              <div class="field">
+                <label for="city">City</label>
+                <input id="city" name="city" placeholder="Mohali" required>
+              </div>
+              <div class="field">
+                <label for="location">Full location</label>
+                <input id="location" name="location" placeholder="Sector, neighbourhood, city" required>
+              </div>
+              <div class="field">
+                <label for="type">Property type</label>
+                <select id="type" name="type" required>
+                  <option value="apartment">Apartment</option>
+                  <option value="villa">Villa</option>
+                  <option value="commercial">Commercial</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="offer">Offer type</label>
+                <select id="offer" name="offer" required>
+                  <option value="sale">For sale</option>
+                  <option value="rent">For rent</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="price">Price in INR</label>
+                <input id="price" name="price" type="number" min="1" placeholder="6800000" required>
+              </div>
+              <div class="field">
+                <label for="area">Area in sq ft</label>
+                <input id="area" name="area" type="number" min="1" placeholder="1450" required>
+              </div>
+              <div class="field">
+                <label for="bedrooms">Bedrooms</label>
+                <input id="bedrooms" name="bedrooms" type="number" min="0" value="3" required>
+              </div>
+              <div class="field">
+                <label for="bathrooms">Bathrooms</label>
+                <input id="bathrooms" name="bathrooms" type="number" min="0" value="2" required>
+              </div>
+              <div class="field">
+                <label for="status">Availability</label>
+                <select id="status" name="status">
+                  <option>Ready to move</option>
+                  <option>Under construction</option>
+                  <option>Available now</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="furnishing">Furnishing</label>
+                <select id="furnishing" name="furnishing">
+                  <option>Unfurnished</option>
+                  <option selected>Semi-furnished</option>
+                  <option>Furnished</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <label for="phone">Contact phone</label>
+                <input id="phone" name="phone" type="tel" placeholder="+91 98765 43210" required>
+              </div>
+              <div class="field field-full">
+                <label for="description">Property description</label>
+                <textarea id="description" name="description" placeholder="Describe the layout, light, location, condition, and what makes the property special…" required></textarea>
+              </div>
+              <div class="field field-full">
+                <label>Amenities</label>
+                <div class="checkbox-grid">
+                  <label class="check"><input type="checkbox" name="amenities" value="Covered parking"> Covered parking</label>
+                  <label class="check"><input type="checkbox" name="amenities" value="Power backup"> Power backup</label>
+                  <label class="check"><input type="checkbox" name="amenities" value="24/7 security"> 24/7 security</label>
+                  <label class="check"><input type="checkbox" name="amenities" value="Lift"> Lift</label>
+                  <label class="check"><input type="checkbox" name="amenities" value="Gym"> Gym</label>
+                  <label class="check"><input type="checkbox" name="amenities" value="Balcony"> Balcony</label>
+                </div>
+              </div>
+            </div>
+            <p class="form-status" aria-live="polite"></p>
+            <button class="btn" type="submit">Publish property</button>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer" id="site-footer"></footer>
+    <script src="js/script.js"></script>
+  </body>
+</html>

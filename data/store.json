@@ -1,0 +1,241 @@
+{
+  "users": [
+    {
+      "id": "28969217-a4b3-451d-8f76-4b502d6a0a5a",
+      "name": "Spotify SaaS Client",
+      "email": "coderzgaming093@gmail.com",
+      "passwordSalt": "6537cde7a04376f8c7dc3fc88bfe0e8c",
+      "passwordHash": "d2d3a6616f96d78c61dc270d5fd6e3b9ece23994a33709558cad0eeeb022d00a272774a27bd3f6cd3c453a57d39ea7b3841fb43fc78bea0358d54979f60397ba",
+      "favorites": [
+        "chandigarh-central-loft"
+      ],
+      "createdAt": "2026-06-19T15:28:21.837Z"
+    }
+  ],
+  "contacts": [],
+  "inquiries": [],
+  "listings": [
+    {
+      "id": "kharar-skyline-residence",
+      "title": "Skyline Residence",
+      "location": "Sector 125, Kharar, Punjab",
+      "city": "Kharar",
+      "type": "apartment",
+      "offer": "sale",
+      "price": 6800000,
+      "bedrooms": 3,
+      "bathrooms": 2,
+      "area": 1480,
+      "status": "Ready to move",
+      "furnishing": "Semi-furnished",
+      "description": "A bright, thoughtfully planned apartment with wide balconies, a calm residential setting, and quick access to Chandigarh. Designed for everyday comfort with generous storage and excellent natural light.",
+      "featured": true,
+      "verified": true,
+      "createdAt": "2026-06-08T10:00:00.000Z",
+      "images": [
+        "images/house-img-1.webp",
+        "images/hall-img-1.webp",
+        "images/kitchen-img-1.webp",
+        "images/bathroom-img-1.webp"
+      ],
+      "amenities": [
+        "Covered parking",
+        "Power backup",
+        "24/7 security",
+        "Lift",
+        "Landscaped garden",
+        "Clubhouse"
+      ],
+      "agent": {
+        "name": "Lakshay Sharma",
+        "phone": "+91 70183 21518",
+        "email": "lakshay092@gmail.com"
+      }
+    },
+    {
+      "id": "mohali-urban-villa",
+      "title": "The Urban Courtyard",
+      "location": "Aerocity, Mohali, Punjab",
+      "city": "Mohali",
+      "type": "villa",
+      "offer": "sale",
+      "price": 14500000,
+      "bedrooms": 4,
+      "bathrooms": 4,
+      "area": 2850,
+      "status": "Ready to move",
+      "furnishing": "Furnished",
+      "description": "A contemporary independent villa centred around a private courtyard. Premium finishes, flexible family spaces, and a quiet address make this a rare move-in-ready home.",
+      "featured": true,
+      "verified": true,
+      "createdAt": "2026-06-04T10:00:00.000Z",
+      "images": [
+        "images/house-img-2.webp",
+        "images/hall-img-2.webp",
+        "images/kitchen-img-2.webp",
+        "images/bathroom-img-2.webp"
+      ],
+      "amenities": [
+        "Private lawn",
+        "Two-car parking",
+        "Solar water heating",
+        "Modular kitchen",
+        "Security system",
+        "Study"
+      ],
+      "agent": {
+        "name": "Sujal Mehta",
+        "phone": "+91 98765 43210",
+        "email": "sujal@example.com"
+      }
+    },
+    {
+      "id": "chandigarh-central-loft",
+      "title": "Central Park Loft",
+      "location": "Sector 35, Chandigarh",
+      "city": "Chandigarh",
+      "type": "apartment",
+      "offer": "rent",
+      "price": 42000,
+      "bedrooms": 2,
+      "bathrooms": 2,
+      "area": 1120,
+      "status": "Available now",
+      "furnishing": "Furnished",
+      "description": "A fully furnished city apartment within walking distance of markets, cafés, and green spaces. Ideal for professionals who value design, convenience, and a central address.",
+      "featured": true,
+      "verified": true,
+      "createdAt": "2026-05-28T10:00:00.000Z",
+      "images": [
+        "images/house-img-3.jpg",
+        "images/hall-img-3.webp",
+        "images/kitchen-img-3.webp",
+        "images/bathroom-img-3.webp"
+      ],
+      "amenities": [
+        "Reserved parking",
+        "High-speed Wi-Fi",
+        "Housekeeping",
+        "Lift",
+        "Security",
+        "Balcony"
+      ],
+      "agent": {
+        "name": "Vaibhav Arora",
+        "phone": "+91 98155 01234",
+        "email": "vaibhav@example.com"
+      }
+    },
+    {
+      "id": "zirakpur-garden-homes",
+      "title": "Garden View Homes",
+      "location": "VIP Road, Zirakpur, Punjab",
+      "city": "Zirakpur",
+      "type": "apartment",
+      "offer": "sale",
+      "price": 8400000,
+      "bedrooms": 3,
+      "bathrooms": 3,
+      "area": 1760,
+      "status": "Under construction",
+      "furnishing": "Unfurnished",
+      "description": "Spacious family homes overlooking landscaped greens, with efficient layouts and a strong amenity mix. Possession is planned with modern specifications and community living in mind.",
+      "featured": false,
+      "verified": true,
+      "createdAt": "2026-05-20T10:00:00.000Z",
+      "images": [
+        "images/house-img-4.webp",
+        "images/hall-img-4.webp",
+        "images/kitchen-img-4.webp",
+        "images/bathroom-img-4.jpg"
+      ],
+      "amenities": [
+        "Swimming pool",
+        "Gym",
+        "Kids' play area",
+        "Jogging track",
+        "Power backup",
+        "Visitor parking"
+      ],
+      "agent": {
+        "name": "Tushar Verma",
+        "phone": "+91 98722 45678",
+        "email": "tushar@example.com"
+      }
+    },
+    {
+      "id": "new-chandigarh-olive-villa",
+      "title": "Olive Grove Villa",
+      "location": "Eco City, New Chandigarh",
+      "city": "New Chandigarh",
+      "type": "villa",
+      "offer": "sale",
+      "price": 22500000,
+      "bedrooms": 5,
+      "bathrooms": 5,
+      "area": 4100,
+      "status": "Ready to move",
+      "furnishing": "Semi-furnished",
+      "description": "A serene large-format villa for families who want privacy without losing city access. The home includes multiple terraces, a garden, and beautifully proportioned entertaining spaces.",
+      "featured": false,
+      "verified": true,
+      "createdAt": "2026-05-12T10:00:00.000Z",
+      "images": [
+        "images/house-img-5.webp",
+        "images/hall-img-5.webp",
+        "images/kitchen-img-5.webp",
+        "images/bathroom-img-5.webp"
+      ],
+      "amenities": [
+        "Private garden",
+        "Servant room",
+        "Home office",
+        "Three-car parking",
+        "Gated community",
+        "Terrace"
+      ],
+      "agent": {
+        "name": "Divyanshu Singh",
+        "phone": "+91 99150 22334",
+        "email": "divyanshu@example.com"
+      }
+    },
+    {
+      "id": "panchkula-business-studio",
+      "title": "Summit Business Studio",
+      "location": "Sector 20, Panchkula, Haryana",
+      "city": "Panchkula",
+      "type": "commercial",
+      "offer": "rent",
+      "price": 68000,
+      "bedrooms": 0,
+      "bathrooms": 2,
+      "area": 1350,
+      "status": "Available now",
+      "furnishing": "Furnished",
+      "description": "A plug-and-play office studio with a reception, meeting room, private cabins, and open workstations. Strong road visibility and easy parking make it suitable for growing teams.",
+      "featured": false,
+      "verified": true,
+      "createdAt": "2026-05-02T10:00:00.000Z",
+      "images": [
+        "images/house-img-6.webp",
+        "images/hall-img-6.webp",
+        "images/kitchen-img-6.webp",
+        "images/bathroom-img-6.jpg"
+      ],
+      "amenities": [
+        "Reception",
+        "Meeting room",
+        "Power backup",
+        "Visitor parking",
+        "CCTV",
+        "Pantry"
+      ],
+      "agent": {
+        "name": "Nitish Bansal",
+        "phone": "+91 99880 11223",
+        "email": "nitish@example.com"
+      }
+    }
+  ]
+}
